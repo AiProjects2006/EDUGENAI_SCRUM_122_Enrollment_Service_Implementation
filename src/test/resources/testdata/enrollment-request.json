@@ -1,0 +1,15 @@
+{
+  "userId": 1001,
+  "courseId": 2001,
+  "studentName": "Test Student",
+  "studentEmail": "student@edugenai.com",
+  "studentGrade": "Grade 10",
+  "requestMessage": "Looking forward to joining this course",
+  "courseTitle": "Introduction to AI",
+  "subjectName": "Computer Science",
+  "gradeLevel": "Grade 10",
+  "creatorId": 501,
+  "creatorName": "Dr. Smith",
+  "creatorEmail": "creator@edugenai.com",
+  "status": "PENDING"
+}
